@@ -1,0 +1,42 @@
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node
+node_modules/
+.next/
+out/
+dist/
+*.tsbuildinfo
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Databases and backups
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+
+# Uploads
+static/uploads/
+backend/static/uploads/
+Backend/static/uploads/
+
+# Other
+*.zip
+*.lnk
+.DS_Store
+Thumbs.db
+
+# Exclude all uploaded inspection files
+**/static/uploads/
+
+# Exclude old laptop instructions
+README_FRIEND_LAPTOP.md
